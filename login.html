@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillBridge Login</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="wrap" style="max-width:420px;padding-top:6vh">
+ <header class="hero"><h1>&#127793; SkillBridge</h1><p>Know your gap. Close it.</p></header>
+ <form id="f" class="card">
+  <h3>Welcome</h3>
+  <input id="name" placeholder="Username (3+ letters)" autocomplete="username" required>
+  <input id="password" type="password" placeholder="Password (8+ characters)" required>
+  <button value="/login" style="width:100%">Log in</button>
+  <button value="/signup" style="width:100%">Create account</button>
+  <details>
+    <summary>Forgot password?</summary>
+    <input id="code" placeholder="Recovery code">
+    <input id="newpw" type="password" placeholder="New password (8+ characters)" autocomplete="new-password">
+    <button type="button" id="reset" style="width:100%">Reset password</button>
+  </details>
+  <p id="msg"></p>
+ </form>
+</div>
+<script>
+const val = id => document.getElementById(id).value;
+async function send(url, data) {
+  const res = await fetch(url, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(data)});
+  const out = await res.json();
+  if (!res.ok) document.getElementById("msg").textContent = out.error;
+  else if (!out.code) location = "/";
+  else {
+    const card = document.getElementById("f");
+    card.innerHTML = "<h3>Save your recovery code</h3><p>You need it if you forget your password. It is shown only once.</p><h2></h2><button type='button'>I saved it</button>";
+    card.querySelector("h2").textContent = out.code;
+    card.querySelector("button").onclick = () => location = "/";
+  }
+}
+document.getElementById("reset").onclick = () => send("/reset", {name: val("name"), code: val("code"), password: val("newpw")});
+document.getElementById("f").onsubmit = async e => {
+  e.preventDefault();
+  const url = (e.submitter || {}).value || "/login";
+  send(url, {name: val("name"), password: val("password")});
+};
+</script>
+</body></html>

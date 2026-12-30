@@ -1,0 +1,128 @@
+{
+  "Data Analyst": [
+    {
+      "skill": "Excel",
+      "why": "Used for quick cleaning and reporting",
+      "link": "https://support.microsoft.com/excel",
+      "project": "Build a monthly expense tracker with totals and a chart"
+    },
+    {
+      "skill": "SQL",
+      "why": "Needed to pull data from databases",
+      "link": "https://sqlbolt.com/",
+      "project": "Write 10 queries on a student marks table"
+    },
+    {
+      "skill": "Statistics",
+      "why": "Helps you draw correct conclusions",
+      "link": "https://www.khanacademy.org/math/statistics-probability",
+      "project": "Summarise exam scores with mean, median and spread"
+    },
+    {
+      "skill": "Python",
+      "why": "Automates analysis on larger data",
+      "link": "https://docs.python.org/3/tutorial/",
+      "project": "Write a script that cleans a CSV file"
+    },
+    {
+      "skill": "Data Visualization",
+      "why": "Makes findings easy to understand",
+      "link": "https://www.kaggle.com/learn/data-visualization",
+      "project": "Make 3 charts from one public dataset"
+    },
+    {
+      "skill": "Power BI",
+      "why": "Common tool for business dashboards",
+      "link": "https://learn.microsoft.com/training/powerplatform/power-bi",
+      "project": "Build a one-page sales dashboard"
+    }
+  ],
+  "Web Developer": [
+    {
+      "skill": "HTML",
+      "why": "Structure of every web page",
+      "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "project": "Build your resume as a web page"
+    },
+    {
+      "skill": "CSS",
+      "why": "Layout and design",
+      "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "project": "Make your resume page work on mobile"
+    },
+    {
+      "skill": "JavaScript",
+      "why": "Makes pages interactive",
+      "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "project": "Build a to-do list app"
+    },
+    {
+      "skill": "Git",
+      "why": "Needed to work in a team",
+      "link": "https://git-scm.com/book",
+      "project": "Put a project on GitHub with 5 commits"
+    },
+    {
+      "skill": "React",
+      "why": "Popular way to build larger interfaces",
+      "link": "https://react.dev/learn",
+      "project": "Rebuild your to-do list in React"
+    },
+    {
+      "skill": "REST APIs",
+      "why": "Connects frontend to backend",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+      "project": "Make an API that lists and adds books"
+    },
+    {
+      "skill": "Databases",
+      "why": "Stores application data",
+      "link": "https://sqlbolt.com/",
+      "project": "Design tables for a library system"
+    }
+  ],
+  "Java Developer": [
+    {
+      "skill": "Java",
+      "why": "The core language",
+      "link": "https://dev.java/learn/",
+      "project": "Write a console bank account program"
+    },
+    {
+      "skill": "OOP",
+      "why": "Foundation of Java design",
+      "link": "https://dev.java/learn/oop/",
+      "project": "Model a library with classes and inheritance"
+    },
+    {
+      "skill": "Data Structures",
+      "why": "Asked in interviews and used daily",
+      "link": "https://www.geeksforgeeks.org/data-structures/",
+      "project": "Implement a stack, queue and linked list"
+    },
+    {
+      "skill": "SQL",
+      "why": "Most backends use a database",
+      "link": "https://sqlbolt.com/",
+      "project": "Write 10 queries on a student marks table"
+    },
+    {
+      "skill": "Git",
+      "why": "Needed to work in a team",
+      "link": "https://git-scm.com/book",
+      "project": "Put a project on GitHub with 5 commits"
+    },
+    {
+      "skill": "Spring Boot",
+      "why": "Widely used Java backend framework",
+      "link": "https://spring.io/guides/gs/spring-boot",
+      "project": "Build a student records API"
+    },
+    {
+      "skill": "REST APIs",
+      "why": "How services talk to each other",
+      "link": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+      "project": "Make an API that lists and adds books"
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+ "Excel": [
+  {
+   "q": "Which function adds a range?",
+   "options": [
+    "SUM",
+    "ADD",
+    "TOTAL",
+    "PLUS"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "A cell reference fixed with $ is called?",
+   "options": [
+    "Absolute",
+    "Relative",
+    "Hidden",
+    "Linked"
+   ],
+   "answer": 0
+  }
+ ],
+ "SQL": [
+  {
+   "q": "Which clause filters rows?",
+   "options": [
+    "ORDER BY",
+    "WHERE",
+    "SELECT",
+    "FROM"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which keyword removes duplicate rows from results?",
+   "options": [
+    "UNIQUE",
+    "DISTINCT",
+    "ONLY",
+    "SINGLE"
+   ],
+   "answer": 1
+  }
+ ],
+ "Statistics": [
+  {
+   "q": "Middle value of sorted data?",
+   "options": [
+    "Mean",
+    "Mode",
+    "Median",
+    "Range"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Most frequent value?",
+   "options": [
+    "Median",
+    "Mean",
+    "Variance",
+    "Mode"
+   ],
+   "answer": 3
+  }
+ ],
+ "Python": [
+  {
+   "q": "Which type is immutable?",
+   "options": [
+    "list",
+    "dict",
+    "tuple",
+    "set"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does len([1,2,3]) return?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1
+  }
+ ],
+ "Data Visualization": [
+  {
+   "q": "Best chart for a trend over time?",
+   "options": [
+    "Pie",
+    "Line",
+    "Table",
+    "Gauge"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Best chart to compare categories?",
+   "options": [
+    "Bar",
+    "Radar",
+    "Area",
+    "Scatter"
+   ],
+   "answer": 0
+  }
+ ],
+ "Power BI": [
+  {
+   "q": "Formula language in Power BI?",
+   "options": [
+    "DAX",
+    "SQL",
+    "HTML",
+    "PHP"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tool used to clean data in Power BI?",
+   "options": [
+    "Paint",
+    "Power Query",
+    "Outlook",
+    "Teams"
+   ],
+   "answer": 1
+  }
+ ],
+ "HTML": [
+  {
+   "q": "Tag for a hyperlink?",
+   "options": [
+    "<link>",
+    "<a>",
+    "<href>",
+    "<url>"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Largest heading tag?",
+   "options": [
+    "<h6>",
+    "<head>",
+    "<h1>",
+    "<big>"
+   ],
+   "answer": 2
+  }
+ ],
+ "CSS": [
+  {
+   "q": "Property that changes text colour?",
+   "options": [
+    "color",
+    "font",
+    "text",
+    "paint"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Selector for a class?",
+   "options": [
+    "#name",
+    ".name",
+    "@name",
+    "*name"
+   ],
+   "answer": 1
+  }
+ ],
+ "JavaScript": [
+  {
+   "q": "Which declares a constant?",
+   "options": [
+    "var",
+    "let",
+    "const",
+    "def"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "typeof [] gives?",
+   "options": [
+    "array",
+    "object",
+    "list",
+    "undefined"
+   ],
+   "answer": 1
+  }
+ ],
+ "Git": [
+  {
+   "q": "Command that saves staged changes?",
+   "options": [
+    "git push",
+    "git commit",
+    "git add",
+    "git pull"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Command that copies a remote repository?",
+   "options": [
+    "git clone",
+    "git init",
+    "git fork",
+    "git log"
+   ],
+   "answer": 0
+  }
+ ],
+ "React": [
+  {
+   "q": "Hook for state?",
+   "options": [
+    "useState",
+    "useData",
+    "setState",
+    "useVar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "React UI is built from?",
+   "options": [
+    "Tables",
+    "Components",
+    "Servers",
+    "Queries"
+   ],
+   "answer": 1
+  }
+ ],
+ "REST APIs": [
+  {
+   "q": "Method usually used to read data?",
+   "options": [
+    "POST",
+    "GET",
+    "DELETE",
+    "PATCH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Status code for Not Found?",
+   "options": [
+    "200",
+    "500",
+    "404",
+    "301"
+   ],
+   "answer": 2
+  }
+ ],
+ "Databases": [
+  {
+   "q": "A primary key must be?",
+   "options": [
+    "Unique",
+    "Empty",
+    "Text",
+    "Repeated"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "A foreign key links to?",
+   "options": [
+    "A file",
+    "Another table's key",
+    "A server",
+    "A view"
+   ],
+   "answer": 1
+  }
+ ],
+ "Java": [
+  {
+   "q": "Entry point method name?",
+   "options": [
+    "start",
+    "main",
+    "run",
+    "init"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which keyword creates an object?",
+   "options": [
+    "create",
+    "object",
+    "new",
+    "make"
+   ],
+   "answer": 2
+  }
+ ],
+ "OOP": [
+  {
+   "q": "Hiding internal data is called?",
+   "options": [
+    "Inheritance",
+    "Encapsulation",
+    "Looping",
+    "Casting"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "A class reusing another class is?",
+   "options": [
+    "Inheritance",
+    "Compilation",
+    "Iteration",
+    "Overflow"
+   ],
+   "answer": 0
+  }
+ ],
+ "Data Structures": [
+  {
+   "q": "Last in, first out structure?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Tree",
+    "Graph"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "First in, first out structure?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Heap",
+    "Set"
+   ],
+   "answer": 1
+  }
+ ],
+ "Spring Boot": [
+  {
+   "q": "Annotation for a REST controller?",
+   "options": [
+    "@RestController",
+    "@Page",
+    "@Api",
+    "@Web"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Spring Boot is built with which language?",
+   "options": [
+    "Ruby",
+    "Java",
+    "PHP",
+    "Swift"
+   ],
+   "answer": 1
+  }
+ ]
+}

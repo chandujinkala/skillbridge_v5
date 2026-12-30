@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillBridge</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">&#127793; Skill<span>Bridge</span></div>
+  <div class="userbar noprint"><span class="chip" id="who"></span><span class="chip" id="xp"></span><span class="chip" id="streak"></span><button class="ghost" id="logout">Log out</button></div>
+</nav>
+<header class="hero">
+  <h1>Know your gap. Close it.</h1>
+  <p>Pick a dream career, show us your skills and get a personal learning roadmap.</p>
+</header>
+<div class="noprint">
+  <div class="grid">
+    <div class="card">
+      <h3>1. Choose your career</h3>
+      <select id="career"></select>
+      <p class="muted">Not in the list?</p>
+      <input id="custom" placeholder="Example: Cyber Security Analyst">
+      <button id="addCareer">Add with AI</button>
+    </div>
+    <div class="card">
+      <h3>2. Tell us about yourself</h3>
+      <textarea id="about" rows="4" placeholder="Courses, projects, certificates. No phone number or address."></textarea>
+      <button id="detect">Detect my skills</button>
+      <div id="note" class="muted"></div>
+      <p class="muted">Or upload your resume (PDF, DOCX or TXT, under 2 MB)</p>
+      <input id="file" type="file" accept=".pdf,.docx,.txt">
+      <button id="upload">Suggest job roles</button>
+      <div id="roles"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>3. Check your skill levels</h3>
+    <div id="skills"></div>
+  </div>
+  <div class="card">
+    <h3>4. Study hours per week</h3>
+    <input id="hours" type="number" min="1" max="60" value="8">
+  </div>
+  <button id="go" class="big">Find my skill gap</button>
+</div>
+<div id="result"></div>
+</div>
+<script src="/extras.js"></script>
+</body>
+</html>
